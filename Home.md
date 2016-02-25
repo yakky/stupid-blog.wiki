@@ -5,7 +5,7 @@
 * [ ] Autosetup
 * [ ] Feeds
 * [ ] Menu
-* [ ] Meta
+* [ ] Meta information
 * [X] Models
 * [ ] PlaceholderField
 * [ ] Plugins
